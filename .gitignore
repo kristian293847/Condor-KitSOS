@@ -1,0 +1,104 @@
+# ==============================================================================
+# Condor KitSOS — .gitignore (React Native + Android Studio + Release Security)
+# ==============================================================================
+
+# --- Secretos, llaves de firma y credenciales de tienda ---
+.env
+.env.*
+!.env.example
+*.jks
+*.p12
+*.pem
+*.key
+*.keystore
+!android/app/debug.keystore
+keystore.properties
+release.properties
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+*play-store*.json
+
+# --- Node.js / Metro / TypeScript / Testing ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.metro-health-check*
+*.jsbundle
+*.tsbuildinfo
+.eslintcache
+/coverage/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# --- Android / Gradle / NDK / C++ (Nitro, MMKV, IAP) ---
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release/
+android/app/debug/
+android/.cxx/
+android/app/.cxx/
+android/.kotlin/
+.gradle/
+build/
+.cxx/
+.kotlin/
+.externalNativeBuild/
+.navigation/
+captures/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.iml
+*.hprof
+
+# --- Xcode / iOS / CocoaPods ---
+ios/build/
+ios/Pods/
+**/Pods/
+/vendor/bundle/
+DerivedData/
+xcuserdata/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.xcuserstate
+**/.xcode.env.local
+
+# --- Fastlane ---
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# --- IDEs y editores ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Sistema operativo (Windows / macOS) ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk

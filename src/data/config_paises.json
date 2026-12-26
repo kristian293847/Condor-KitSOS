@@ -1,0 +1,331 @@
+{
+  "defaultCountryCode": "MX",
+  "supportedLanguages": ["es", "en", "pt", "fr"],
+  "countries": [
+    {
+      "code": "AR",
+      "name": { "es": "Argentina", "en": "Argentina", "pt": "Argentina", "fr": "Argentine" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "107" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "100" },
+        { "id": "police", "labelKey": "emergency.police", "number": "101" }
+      ]
+    },
+    {
+      "code": "BO",
+      "name": { "es": "Bolivia", "en": "Bolivia", "pt": "Bolívia", "fr": "Bolivie" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "police", "labelKey": "emergency.police", "number": "110" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "119" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "165" }
+      ]
+    },
+    {
+      "code": "BR",
+      "name": { "es": "Brasil", "en": "Brazil", "pt": "Brasil", "fr": "Brésil" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "pt",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "190" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "192" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "193" },
+        { "id": "civil_defense", "labelKey": "emergency.civilDefense", "number": "199" }
+      ]
+    },
+    {
+      "code": "BZ",
+      "name": { "es": "Belice", "en": "Belize", "pt": "Belize", "fr": "Belize" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "fire_medical", "labelKey": "emergency.fireMedical", "number": "90" }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": { "es": "Canadá", "en": "Canada", "pt": "Canadá", "fr": "Canada" },
+      "region": "north_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "rescue", "labelKey": "emergency.searchRescue", "number": "1-800-267-7270" }
+      ]
+    },
+    {
+      "code": "CL",
+      "name": { "es": "Chile", "en": "Chile", "pt": "Chile", "fr": "Chili" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "medical", "labelKey": "emergency.medical", "number": "131" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "132" },
+        { "id": "police", "labelKey": "emergency.police", "number": "133" },
+        { "id": "rescue", "labelKey": "emergency.searchRescue", "number": "137" }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": { "es": "Colombia", "en": "Colombia", "pt": "Colômbia", "fr": "Colombie" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "123" },
+        { "id": "red_cross", "labelKey": "emergency.redCross", "number": "132" },
+        { "id": "civil_defense", "labelKey": "emergency.civilDefense", "number": "144" }
+      ]
+    },
+    {
+      "code": "CR",
+      "name": { "es": "Costa Rica", "en": "Costa Rica", "pt": "Costa Rica", "fr": "Costa Rica" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" }
+      ]
+    },
+    {
+      "code": "CU",
+      "name": { "es": "Cuba", "en": "Cuba", "pt": "Cuba", "fr": "Cuba" },
+      "region": "caribbean",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "medical", "labelKey": "emergency.medical", "number": "104" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "105" },
+        { "id": "police", "labelKey": "emergency.police", "number": "106" }
+      ]
+    },
+    {
+      "code": "DO",
+      "name": { "es": "República Dominicana", "en": "Dominican Republic", "pt": "República Dominicana", "fr": "République dominicaine" },
+      "region": "caribbean",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" }
+      ]
+    },
+    {
+      "code": "EC",
+      "name": { "es": "Ecuador", "en": "Ecuador", "pt": "Equador", "fr": "Équateur" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" }
+      ]
+    },
+    {
+      "code": "SV",
+      "name": { "es": "El Salvador", "en": "El Salvador", "pt": "El Salvador", "fr": "Salvador" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "913" },
+        { "id": "red_cross", "labelKey": "emergency.redCross", "number": "2222-5155" }
+      ]
+    },
+    {
+      "code": "GT",
+      "name": { "es": "Guatemala", "en": "Guatemala", "pt": "Guatemala", "fr": "Guatemala" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "110" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "122" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "128" }
+      ]
+    },
+    {
+      "code": "GY",
+      "name": { "es": "Guyana", "en": "Guyana", "pt": "Guiana", "fr": "Guyana" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "911" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "912" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "913" }
+      ]
+    },
+    {
+      "code": "HT",
+      "name": { "es": "Haití", "en": "Haiti", "pt": "Haiti", "fr": "Haïti" },
+      "region": "caribbean",
+      "unitSystem": "metric",
+      "defaultLanguage": "fr",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "114" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "115" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "116" }
+      ]
+    },
+    {
+      "code": "HN",
+      "name": { "es": "Honduras", "en": "Honduras", "pt": "Honduras", "fr": "Honduras" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "198" },
+        { "id": "red_cross", "labelKey": "emergency.redCross", "number": "195" }
+      ]
+    },
+    {
+      "code": "JM",
+      "name": { "es": "Jamaica", "en": "Jamaica", "pt": "Jamaica", "fr": "Jamaïque" },
+      "region": "caribbean",
+      "unitSystem": "metric",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "119" },
+        { "id": "fire_medical", "labelKey": "emergency.fireMedical", "number": "110" }
+      ]
+    },
+    {
+      "code": "MX",
+      "name": { "es": "México", "en": "Mexico", "pt": "México", "fr": "Mexique" },
+      "region": "north_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "red_cross", "labelKey": "emergency.redCross", "number": "55 5395 1111" },
+        { "id": "civil_defense", "labelKey": "emergency.civilDefense", "number": "800 004 1300" }
+      ]
+    },
+    {
+      "code": "NI",
+      "name": { "es": "Nicaragua", "en": "Nicaragua", "pt": "Nicarágua", "fr": "Nicaragua" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "118" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "115" },
+        { "id": "red_cross", "labelKey": "emergency.redCross", "number": "128" }
+      ]
+    },
+    {
+      "code": "PA",
+      "name": { "es": "Panamá", "en": "Panama", "pt": "Panamá", "fr": "Panama" },
+      "region": "central_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "103" },
+        { "id": "police", "labelKey": "emergency.police", "number": "104" }
+      ]
+    },
+    {
+      "code": "PY",
+      "name": { "es": "Paraguay", "en": "Paraguay", "pt": "Paraguai", "fr": "Paraguay" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "132" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "141" }
+      ]
+    },
+    {
+      "code": "PE",
+      "name": { "es": "Perú", "en": "Peru", "pt": "Peru", "fr": "Pérou" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "105" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "106" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "116" }
+      ]
+    },
+    {
+      "code": "PR",
+      "name": { "es": "Puerto Rico", "en": "Puerto Rico", "pt": "Porto Rico", "fr": "Porto Rico" },
+      "region": "caribbean",
+      "unitSystem": "imperial",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" }
+      ]
+    },
+    {
+      "code": "SR",
+      "name": { "es": "Surinam", "en": "Suriname", "pt": "Suriname", "fr": "Suriname" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "115" }
+      ]
+    },
+    {
+      "code": "TT",
+      "name": { "es": "Trinidad y Tobago", "en": "Trinidad and Tobago", "pt": "Trinidad e Tobago", "fr": "Trinité-et-Tobago" },
+      "region": "caribbean",
+      "unitSystem": "metric",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "police", "labelKey": "emergency.police", "number": "999" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "990" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "811" }
+      ]
+    },
+    {
+      "code": "US",
+      "name": { "es": "Estados Unidos", "en": "United States", "pt": "Estados Unidos", "fr": "États-Unis" },
+      "region": "north_america",
+      "unitSystem": "imperial",
+      "defaultLanguage": "en",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "poison", "labelKey": "emergency.poisonControl", "number": "1-800-222-1222" }
+      ]
+    },
+    {
+      "code": "UY",
+      "name": { "es": "Uruguay", "en": "Uruguay", "pt": "Uruguai", "fr": "Uruguay" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "fire", "labelKey": "emergency.fire", "number": "104" },
+        { "id": "medical", "labelKey": "emergency.medical", "number": "105" }
+      ]
+    },
+    {
+      "code": "VE",
+      "name": { "es": "Venezuela", "en": "Venezuela", "pt": "Venezuela", "fr": "Venezuela" },
+      "region": "south_america",
+      "unitSystem": "metric",
+      "defaultLanguage": "es",
+      "emergencyNumbers": [
+        { "id": "general", "labelKey": "emergency.general", "number": "911" },
+        { "id": "civil_defense", "labelKey": "emergency.civilDefense", "number": "171" }
+      ]
+    }
+  ]
+}
